@@ -21,7 +21,6 @@ public class TicketServiceImpl implements TicketService {
 
     public TicketServiceImpl(GateRepository gateRepository,
                              VehicleRepository vehicleRepository,
-                             SpotAssignmentStrategy spotAssignmentStrategy,
                              ParkingLotRepository parkingLotRepository,
                              TicketRepository ticketRepository) {
         this.gateRepository = gateRepository;

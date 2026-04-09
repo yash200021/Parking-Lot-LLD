@@ -8,6 +8,13 @@ public class IssueTicketRequestDto {
     private VehicleType vehicleType;
     private String ownerName;
 
+    public IssueTicketRequestDto(Long id, String vehicleNumber, VehicleType vehicleType, String ownerName) {
+        this.id = id;
+        this.vehicleNumber = vehicleNumber;
+        this.vehicleType = vehicleType;
+        this.ownerName = ownerName;
+    }
+
     public Long getId() {
         return id;
     }
