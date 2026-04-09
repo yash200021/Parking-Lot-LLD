@@ -40,4 +40,12 @@ public class Ticket extends BaseModel {
     public void setParkingSpot(ParkingSpot parkingSpot) {
         this.parkingSpot = parkingSpot;
     }
+
+    public Gate getGeneratedAt() {
+        return generatedAt;
+    }
+
+    public void setGeneratedAt(Gate generatedAt) {
+        this.generatedAt = generatedAt;
+    }
 }

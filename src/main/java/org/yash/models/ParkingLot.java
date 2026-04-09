@@ -7,7 +7,7 @@ public class ParkingLot extends BaseModel {
     private List<Gate> gates;
     private List<VehicleType> supportedVehicleTypes;
     private FeeCalculationStrategyType feeCalculationStrategyType;
-    private List<ParkingSpotAssignmentStrategyType> spotAssignmentStrategyTypes;
+    private ParkingSpotAssignmentStrategyType spotAssignmentStrategyType;
 
     public List<ParkingFloor> getParkingFloors() {
         return parkingFloors;
@@ -41,11 +41,11 @@ public class ParkingLot extends BaseModel {
         this.feeCalculationStrategyType = feeCalculationStrategyType;
     }
 
-    public List<ParkingSpotAssignmentStrategyType> getSpotAssignmentStrategyTypes() {
-        return spotAssignmentStrategyTypes;
+    public ParkingSpotAssignmentStrategyType getSpotAssignmentStrategyType() {
+        return spotAssignmentStrategyType;
     }
 
-    public void setSpotAssignmentStrategyTypes(List<ParkingSpotAssignmentStrategyType> spotAssignmentStrategyTypes) {
-        this.spotAssignmentStrategyTypes = spotAssignmentStrategyTypes;
+    public void setSpotAssignmentStrategyType(ParkingSpotAssignmentStrategyType spotAssignmentStrategyType) {
+        this.spotAssignmentStrategyType = spotAssignmentStrategyType;
     }
 }
